@@ -85,25 +85,64 @@ const PROFILE = {
   blog: {
     posts: [
       {
-        slug: "docker-fights-database",
-        title: "Docker compose and database connections",
+        slug: "stop-wrapping-every-rest-api-in-mcp",
+        title: "Stop Wrapping Every REST API in MCP: Pragmatic Integration Beats Protocol Hype",
         category: "technical",
         categoryLabel: "Technical",
-        date: "2025-07-10",
+        date: "2026-12-20",
         readTime: "7 min",
-        tags: ["Docker", "DevOps", "Tips"],
-        excerpt:
-          "Ever had an Problem with docker compose and connection your app with the database?",
+        tags: ["MCP", "REST API", "AI Agents", "Architecture", "CLI", "Integration"],
+        excerpt: "Wrapping a clean REST API 1:1 in an MCP server rarely solves an integration problem—it duplicates interfaces, bloats context windows, and adds security overhead. Where REST, CLIs, and A2A beat MCP, and the few cases where MCP actually earns its keep."
       },
       {
-        slug: "ai-workflow-pack-orchestrating-copilot",
-        title: "Orchestrating Copilot: a repo-ready .github Workflow Pack for Enterprise AI Delivery",
+        slug: "landing-zones-and-sovereignty-azure-aws-stackit",
+        title: "Landing Zones and Cloud Sovereignty: Comparing Azure, AWS, and STACKIT in Practice",
         category: "technical",
         categoryLabel: "Technical",
-        date: "2026-01-26",
-        readTime: "7 min",
-        tags: ["AI", "GitHub Copilot", "VS Code", "Enterprise", "Governance", "Delivery"],
-        excerpt: "AI creates real value long before autonomy: through intentional orchestration under human control. This post introduces a repo-ready .github workflow pack that makes Copilot usage predictable, traceable, and enterprise-friendly—without pretending there’s one universal right way."
+        date: "2026-11-23",
+        readTime: "11 min",
+        tags: ["Cloud Architecture", "Landing Zone", "Sovereignty", "Azure", "AWS", "STACKIT", "DevOps"],
+        excerpt: "Platform, Application, and Sovereign Landing Zones mean different things across Azure, AWS, and STACKIT. A practical comparison of their IaC philosophies, operational trade-offs, and why digital sovereignty is never a binary checkbox."
+      },
+      {
+        slug: "ai-agents-are-great-integration-is-hard",
+        title: "AI Agents Are Great. Integration Is Hard.",
+        category: "technical",
+        categoryLabel: "Technical",
+        date: "2026-09-22",
+        readTime: "8 min",
+        tags: ["AI Agents", "Architecture", "Enterprise", "Context Engineering", "Integration"],
+        excerpt: "Showcases optimize for maximum agent autonomy. Enterprise AI must optimize for controlled integration. Why moving from impressive personal demos to dependable enterprise delivery is an architectural context problem, not a model benchmark race."
+      },
+      {
+        slug: "ai-automation-is-not-a-personality",
+        title: "Stop Automating Everything with AI: Sometimes You Should Just Write the Software",
+        category: "thoughts",
+        categoryLabel: "Business & Thoughts",
+        date: "2026-09-16",
+        readTime: "8 min",
+        tags: ["AI", "Automation", "Software Engineering", "Vibecoding", "Architecture"],
+        excerpt: "AI is accessible to everyone, but not every workflow needs an AI runtime. Define the problem first, then choose between a model, a script, or a combination of both."
+      },
+      {
+        slug: "secondbrain-obsidian-ai",
+        title: "Building a Sovereign Second Brain: Local AI, Pure Markdown, and Zero Vector DB Hype",
+        category: "technical",
+        categoryLabel: "Technical",
+        date: "2026-09-01",
+        readTime: "10 min",
+        tags: ["Second Brain", "Obsidian", "Local AI", "Hermes", "Ollama", "Whisper", "Architecture"],
+        excerpt: "Knowledge management fails when it turns into maintenance debt. Here is how I built a local-first, Markdown-based Second Brain on macOS with Ollama, Whisper, and Hermes cron automations—without vector DBs or cloud dependencies."
+      },
+      {
+        slug: "consulting-networking-between-billability-and-afterwork",
+        title: "Networking in consulting: somewhere between billability and after-work beer",
+        category: "thoughts",
+        categoryLabel: "Business & Thoughts",
+        date: "2026-05-15",
+        readTime: "4 min",
+        tags: ["Consulting", "Career", "Networking", "Community"],
+        excerpt: "Networking gets useful when it stops being performance art and becomes honest exchange about trends, careers, client reality, and good work."
       },
       {
         slug: "corporate-career-without-starbucks-ai-app",
@@ -126,34 +165,25 @@ const PROFILE = {
         excerpt: "Between Raspberry Pi minimalism and full self-hosting ambition lies the real question: not what can be hosted at home, but what should be."
       },
       {
-        slug: "consulting-networking-between-billability-and-afterwork",
-        title: "Networking in consulting: somewhere between billability and after-work beer",
-        category: "thoughts",
-        categoryLabel: "Business & Thoughts",
-        date: "2026-05-15",
-        readTime: "4 min",
-        tags: ["Consulting", "Career", "Networking", "Community"],
-        excerpt: "Networking gets useful when it stops being performance art and becomes honest exchange about trends, careers, client reality, and good work."
-      },
-      {
-        slug: "secondbrain-obsidian-ai",
-        title: "Building a Sovereign Second Brain: Local AI, Pure Markdown, and Zero Vector DB Hype",
+        slug: "ai-workflow-pack-orchestrating-copilot",
+        title: "Orchestrating Copilot: a repo-ready .github Workflow Pack for Enterprise AI Delivery",
         category: "technical",
         categoryLabel: "Technical",
-        date: "2026-09-01",
-        readTime: "10 min",
-        tags: ["Second Brain", "Obsidian", "Local AI", "Hermes", "Ollama", "Whisper", "Architecture"],
-        excerpt: "Knowledge management fails when it turns into maintenance debt. Here is how I built a local-first, Markdown-based Second Brain on macOS with Ollama, Whisper, and Hermes cron automations—without vector DBs or cloud dependencies."
+        date: "2026-01-26",
+        readTime: "7 min",
+        tags: ["AI", "GitHub Copilot", "VS Code", "Enterprise", "Governance", "Delivery"],
+        excerpt: "AI creates real value long before autonomy: through intentional orchestration under human control. This post introduces a repo-ready .github workflow pack that makes Copilot usage predictable, traceable, and enterprise-friendly—without pretending there’s one universal right way."
       },
       {
-        slug: "ai-automation-is-not-a-personality",
-        title: "Stop Automating Everything with AI: Sometimes You Should Just Write the Software",
-        category: "thoughts",
-        categoryLabel: "Business & Thoughts",
-        date: "2026-09-16",
-        readTime: "8 min",
-        tags: ["AI", "Automation", "Software Engineering", "Vibecoding", "Architecture"],
-        excerpt: "AI is accessible to everyone, but not every workflow needs an AI runtime. Define the problem first, then choose between a model, a script, or a combination of both."
+        slug: "docker-fights-database",
+        title: "Docker compose and database connections",
+        category: "technical",
+        categoryLabel: "Technical",
+        date: "2025-07-10",
+        readTime: "7 min",
+        tags: ["Docker", "DevOps", "Tips"],
+        excerpt:
+          "Ever had an Problem with docker compose and connection your app with the database?",
       }
     ]
   },

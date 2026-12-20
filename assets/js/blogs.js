@@ -37,6 +37,12 @@ function getCategoryBadgeHtml(category, categoryLabel) {
   return `<span class="badge-category badge-category--default">${escapeFn(label)}</span>`;
 }
 
+function getSortedBlogPosts(data) {
+  return [...(data.blog?.posts || [])].sort((a, b) =>
+    String(b.date || '').localeCompare(String(a.date || ''))
+  );
+}
+
 /* =========================
    Blog index
    ========================= */
@@ -44,7 +50,7 @@ function renderBlogIndex(data) {
   const root = document.getElementById('blogList');
   if (!root) return;
 
-  const posts = data.blog?.posts || [];
+  const posts = getSortedBlogPosts(data);
   if (!posts.length) {
     root.innerHTML = `<div class="card p-6 opacity-75">Noch keine Posts – bald mehr.</div>`;
     return;
@@ -126,8 +132,9 @@ async function renderBlogPost(data) {
     return params.get(key);
   });
 
-  const slug = getParam('slug') || (data.blog?.posts?.[0]?.slug);
-  const postMeta = (data.blog?.posts || []).find(p => p.slug === slug);
+  const posts = getSortedBlogPosts(data);
+  const slug = getParam('slug') || (posts[0]?.slug);
+  const postMeta = posts.find(p => p.slug === slug);
 
   if (!postMeta) {
     if (titleEl) titleEl.textContent = 'Post nicht gefunden';
