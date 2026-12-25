@@ -77,8 +77,26 @@ const PROFILE = {
   
   // Tools
   tools: [
-    { name: "Turnierplan", desc: "Einfacher, Konfigurierbarer Turnierplan für Turniere mit mehreren Spielplätzen", url: "https://tools.hoehr.net/turnierplan/", tag: "Freizeit", icon: "log" },
-    { name: "Endnotenrechner", desc: "Berechne deine Endnote des Studiums an der Universität Paderborn", url: "https://tools.hoehr.net/endnotenrechner/", tag: "Studium", icon: "pulse" },
+    { name: "Turnierplan", desc: "Plane Turniere mit mehreren Spielplätzen und passe den Spielplan an dein Turnier an. Direkt im Browser nutzbar.", url: "https://tools.hoehr.net/turnierplan/", tag: "Freizeit", icon: "log", kind: "live", license: "zur freien Nutzung" },
+    { name: "Endnotenrechner", desc: "Berechne deine Studienabschlussnote an der Universität Paderborn. Direkt im Browser nutzbar.", url: "https://tools.hoehr.net/endnotenrechner/", tag: "Studium", icon: "pulse", kind: "live", license: "zur freien Nutzung" },
+    {
+      name: "Fullstack-Template: FastAPI & React",
+      desc: "Eine Vorlage für eigene Webanwendungen: FastAPI im Backend, React mit TypeScript und Material UI im Frontend. Mit MariaDB, Keycloak und Docker Compose als Ausgangspunkt zum Anpassen und selbst Hosten.",
+      url: "https://github.com/hrdominik/fastapi-react-template",
+      tag: "Entwicklung",
+      icon: "code",
+      kind: "repository",
+      license: "GPL-3.0"
+    },
+    {
+      name: "Calendar Meeting Notes (Obsidian-Plugin)",
+      desc: "Erstelle Meeting-Notizen aus lokalen Kalenderterminen direkt in Obsidian – mit Vorlagen und Projektzuordnung. Für macOS 14+ mit Apple Silicon. Quellcode und Hinweise zur manuellen Installation auf GitHub.",
+      url: "https://github.com/hrdominik/obsidian-plugin-calendar-meeting-notes",
+      tag: "Produktivität",
+      icon: "log",
+      kind: "repository",
+      license: "AGPL-3.0"
+    },
   ],
 
   // Blog posts

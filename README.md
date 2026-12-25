@@ -74,7 +74,7 @@ All personal content lives in a single `PROFILE` object inside `assets/data/prof
 - About text
 - Social links (GitHub, LinkedIn, blog, linktree, tools)
 - Linktree entries (business & private categories)
-- Tools metadata (name, description, URL, tag)
+- Tools metadata (name, description, URL, tag, icon, kind, license)
 - Blog post metadata (slug, title, date, read time, tags, excerpt)
 - Skills (technical & professional, grouped with icons and accent flags)
 - Full CV / experience timeline (work, education, volunteering)
@@ -129,12 +129,15 @@ Each link entry supports a label, URL, description, icon, and optional styling (
 
 ### Tools (Hosted somewhere else)
 
-The `/tools/` page showcases small web utilities. The tools themselves are **hosted on a separate subdomain** (`tools.hoehr.net`), not in this repository. This page only provides metadata-driven cards that link out to the hosted tools:
+The `/tools/` page showcases hosted web utilities and GitHub repositories. Cards distinguish **Live-Tool** (`kind: "live"`, action: "Tool öffnen") from **Repository** (`kind: "repository"`, action: "Repository ansehen"). Existing entries without a kind default to Live-Tool. The projects themselves are not hosted in this repository:
 
 - **Turnierplan** — Configurable tournament bracket planner
 - **Endnotenrechner** — Final grade calculator for Paderborn University
+- **FastAPI & React – Fullstack-Template** — Starting point for self-hosted web applications
+- **Calendar Meeting Notes – Obsidian-Plugin** — Local calendar-to-note workflow for Obsidian on macOS 14+ with Apple Silicon
 
 Tool entries are defined in `PROFILE.tools` and rendered dynamically by `tools.js`.
+The optional `license` field adds a license badge using the existing theme styles. License labels show GPL-3.0 for the FastAPI/React template and AGPL-3.0 for Calendar Meeting Notes, as declared in their repositories. The two live tools show "zur freien Nutzung" at the owner's explicit request; no formal license declaration was found in the scripts repository when checked on 2026-12-25. Missing fields render no license badge.
 
 ### Inline SVG Icon System
 
